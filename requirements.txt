@@ -1,0 +1,12 @@
+# Dependências Python - Servidor Doméstico 24/7
+# Gerado a partir do pyproject.toml
+# Use 'uv pip install' para instalação rápida
+
+beautifulsoup4>=4.12
+curl-cffi>=0.17.0
+lxml>=5.2
+python-dotenv>=1.0
+pyyaml>=6.0
+requests>=2.32
+telegram>=21.6
+websocket-client>=1.9.2

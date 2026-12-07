@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+venv/
+.env
+.env.local
+*.env
+*.env.*
+
+# Secrets & configs with real values
+config.yaml
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*$py.class
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Browser profiles & cookies (data/ from bot-ofertas)
+data/
+
+# Herbs
+*.db-shm
+*.db-wal
+
+# PM2 logs
+.pm2/
+*.pm2.log
+
+# Playwright browsers
+pw-browsers/
+
+# uv/poetry lock files (optional - can be committed for reproducibility)
+# uv.lock
+# poetry.lock
